@@ -21,6 +21,7 @@ BuildRequires: pkgconfig(Qt5Widgets)
 BuildRequires: pkgconfig(Qt5Concurrent)
 BuildRequires: cmake(KF5DocTools)
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Config)
 BuildRequires: cmake(KF5CoreAddons)
 BuildRequires: cmake(KF5I18n)
